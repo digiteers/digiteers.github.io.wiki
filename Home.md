@@ -1,5 +1,6 @@
 Welcome to the digiteers.github.io wiki!
 
+https://github.com/blog/1081-instantly-beautiful-project-pages
 
 https://help.github.com/articles/user-organization-and-project-pages/
 
